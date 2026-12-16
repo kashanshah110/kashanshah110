@@ -32,7 +32,7 @@
 
 <p align="center">
 <a href="https://github.com/kashanshah110"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="React Blog Dashboard: Blog dashboard built with React, Vite and Redux Toolkit for global state, from the DigiSkills MERN program. Language: JavaScript. Tags: react, redux, vite." width="49%"></picture></a>
-<a href="https://github.com/kashanshah110"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="Portfolio: Responsive portfolio with scroll animations, mobile navigation and form validation, plus small JavaScript apps. Language: HTML. Tags: css, javascript." width="49%"></picture></a>
+<a href="https://kashan-ali-portfolio-pey8.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="Portfolio: Responsive portfolio with scroll animations, mobile navigation and form validation, plus small JavaScript apps. Language: HTML. Tags: css, javascript." width="49%"></picture></a>
 </p>
 
 <p align="center">

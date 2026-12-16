@@ -1,32 +1,115 @@
 {
     "username": "kashanshah110",
     "name": "KASHAN",
-    "role": "Full stack developer who builds cinematic portfolio sites",
-    "location": "City, Country",
+    "role": "Full Stack Developer (MERN) building clean, scalable web apps",
+    "location": "Rawalpindi, Pakistan",
     "photo": "profile/avatar.png",
-    "about": [
-        { "message": "feat: building my next cinematic portfolio site", "date": "today" },
-        { "message": "chore: learning WebGL shaders and motion design", "date": "this week" },
-        { "message": "release: shipped a client portfolio with GSAP", "date": "last month" },
-        { "message": "init: wrote my first line of code", "date": "2024" }
+    "about": [{
+            "message": "perf: optimizing jktoolshub.com Lighthouse scores",
+            "date": "today"
+        },
+        {
+            "message": "chore: business development intern at Havixa Solutions",
+            "date": "this month"
+        },
+        {
+            "message": "release: finished MERN internship at CodeAlpha",
+            "date": "last month"
+        },
+        {
+            "message": "init: BSIT graduate turned MERN developer",
+            "date": "day one"
+        }
     ],
     "stack": [
-        "JavaScript", "TypeScript", "React", "Next.js",
-        "Node.js", "Tailwind CSS", "GSAP", "Three.js",
-        "Figma", "Git", "GitHub", "Vite",
-        "HTML5", "Framer", "MongoDB", "Vercel"
+        "JavaScript",
+        "HTML5",
+        "CSS",
+        "React",
+        "Redux",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Mongoose",
+        "JSON Web Tokens",
+        "Git",
+        "GitHub",
+        "Netlify",
+        "Postman",
+        "Typescript",
+        "Angular.js",
+        "Three.js"
     ],
-    "projects": [
-        { "name": "project-one", "url": "https://github.com/kashanshah110/project-one", "description": "One sentence about what this project does and why it is fun.", "language": "TypeScript", "tags": ["react", "gsap", "portfolio"] },
-        { "name": "project-two", "url": "https://github.com/kashanshah110/project-two", "description": "One sentence about what this project does and why it is fun.", "language": "JavaScript", "tags": ["three.js", "webgl"] },
-        { "name": "project-three", "url": "https://github.com/kashanshah110/project-three", "description": "One sentence about what this project does and why it is fun.", "language": "TypeScript", "tags": ["next.js", "api", "mongodb"] },
-        { "name": "project-four", "url": "https://github.com/kashanshah110/project-four", "description": "One sentence about what this project does and why it is fun.", "language": "CSS", "tags": ["ui", "animation"] }
+    "projects": [{
+            "name": "UrbanWear",
+            "url": "https://github.com/kashanshah110",
+            "description": "Full stack MERN clothing store with cart, wishlist, checkout, order tracking, OTP email login and an admin panel.",
+            "language": "JavaScript",
+            "tags": [
+                "react",
+                "node.js",
+                "mongodb"
+            ]
+        },
+        {
+            "name": "JK Toolshub",
+            "url": "https://jktoolshub.com",
+            "description": "Live free online tools site: image compressor, PDF and Word tools, calculators. Lighthouse 100 in SEO and accessibility.",
+            "language": "JavaScript",
+            "tags": [
+                "html",
+                "css",
+                "seo"
+            ]
+        },
+        {
+            "name": "React Blog Dashboard",
+            "url": "https://github.com/kashanshah110",
+            "description": "Blog dashboard built with React, Vite and Redux Toolkit for global state, from the DigiSkills MERN program.",
+            "language": "JavaScript",
+            "tags": [
+                "react",
+                "redux",
+                "vite"
+            ]
+        },
+        {
+            "name": "Portfolio",
+            "url": "https://github.com/kashanshah110",
+            "description": "Responsive portfolio with scroll animations, mobile navigation and form validation, plus small JavaScript apps.",
+            "language": "HTML",
+            "tags": [
+                "css",
+                "javascript"
+            ]
+        }
     ],
-    "links": [
-        { "icon": "instagram", "label": "Instagram", "handle": "@your-handle", "url": "https://instagram.com/your-handle" },
-        { "icon": "github", "label": "GitHub", "handle": "@kashanshah110", "url": "https://github.com/kashanshah110" },
-        { "icon": "linkedin", "label": "LinkedIn", "handle": "in/your-handle", "url": "https://linkedin.com/in/your-handle" },
-        { "icon": "mail", "label": "Email", "handle": "you@example.com", "url": "mailto:you@example.com" }
+    "links": [{
+            "icon": "github",
+            "label": "GitHub",
+            "handle": "@kashanshah110",
+            "url": "https://github.com/kashanshah110"
+        },
+        {
+            "icon": "linkedin",
+            "label": "LinkedIn",
+            "handle": "in/kashan-ali-29815b30a",
+            "url": "https://linkedin.com/in/kashan-ali-29815b30a"
+        },
+        {
+            "icon": "globe",
+            "label": "Website",
+            "handle": "jktoolshub.com",
+            "url": "https://jktoolshub.com"
+        },
+        {
+            "icon": "mail",
+            "label": "Email",
+            "handle": "Say hello",
+            "url": "mailto:syedkashanali623@gmail.com"
+        }
     ],
     "palette": {
         "light": {
@@ -34,7 +117,13 @@
             "border": "#EAD3CC",
             "text": "#1E0B0C",
             "muted": "#7A5E5A",
-            "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+            "levels": [
+                "#F1E2DD",
+                "#F7C6BF",
+                "#F08A80",
+                "#E1141A",
+                "#9A0B10"
+            ],
             "glow": "#FFFFFF"
         },
         "dark": {
@@ -42,7 +131,13 @@
             "border": "#2E1A1C",
             "text": "#FBF3EC",
             "muted": "#A98F8B",
-            "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+            "levels": [
+                "#24100F",
+                "#5A0D12",
+                "#9A1218",
+                "#E1141A",
+                "#FF5A5E"
+            ],
             "glow": "#FFD9D6"
         }
     }
